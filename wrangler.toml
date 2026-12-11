@@ -1,0 +1,13 @@
+name = "t-and-j-cleaning"
+compatibility_date = "2024-09-01"
+pages_build_output_dir = "dist"
+
+# Create these in the Cloudflare dashboard (or `wrangler kv namespace create ENQUIRIES`)
+# and uncomment with your real IDs:
+# [[kv_namespaces]]
+# binding = "ENQUIRIES"
+# id = "REPLACE_WITH_KV_ID"
+#
+# [[r2_buckets]]          # optional: stores customer property photos
+# binding = "PHOTOS"
+# bucket_name = "enquiry-photos"

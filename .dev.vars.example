@@ -1,0 +1,9 @@
+# Copy to .dev.vars for local testing. In production set these as Pages secrets.
+ADMIN_TOKEN=choose-a-long-random-string
+OWNER_EMAIL=owner@example.com
+RESEND_API_KEY=
+MAIL_FROM=enquiries@yourdomain.co.uk
+TURNSTILE_SECRET=
+# Private base location (NEVER the home address in public code) - e.g. a nearby central point
+BASE_LAT=53.8008
+BASE_LNG=-1.5491

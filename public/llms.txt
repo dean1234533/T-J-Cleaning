@@ -1,0 +1,29 @@
+# T & J Cleaning
+
+> Family-run domestic cleaning service in Leeds, UK. The owner cleans alongside her daughters, so customers deal directly with the people who clean their home.
+
+## Services
+- Regular home cleaning (weekly, fortnightly, general upkeep)
+- Deep cleaning
+- One-off cleaning (occasional, seasonal, preparing for visitors)
+- Move-in / move-out cleaning
+
+## Pricing
+No fixed prices. Every quote is personalised, based on property size, bedrooms, bathrooms, type of cleaning, condition, frequency and location (including travel). A property assessment may be required before a final quote.
+
+## Coverage
+Leeds and selected surrounding areas. Requests outside listed areas are subject to approval.
+
+## Pages
+- [Services](https://www.example.co.uk/services)
+- [About](https://www.example.co.uk/about)
+- [Areas We Cover](https://www.example.co.uk/areas)
+- [Request a Quote](https://www.example.co.uk/quote)
+- [Contact](https://www.example.co.uk/contact)
+
+<!-- Replace www.example.co.uk with the live domain before launch. -->
+
+## Facts
+- Business: T & J Cleaning, Leeds, West Yorkshire, UK
+- Type: domestic (home) cleaning, family-run
+- Quotes: free-form personalised quotes; no published price list

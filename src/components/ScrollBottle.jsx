@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react';
 // Scroll-scrubbed product turntable: the bottle turns as the section passes through the viewport.
 // photographic frames (5 captured + motion-interpolated in-betweens) cross-faded for smoothness. Falls back to a still frame without JS / reduced motion.
 const N = 33;
-const SRC = Array.from({ length: N }, (_, i) => `/images/bottle/f${i}.jpg`);
+const SRC = Array.from({ length: N }, (_, i) => `${import.meta.env.BASE_URL}images/bottle/f${i}.jpg`);
 
 export default function ScrollBottle({ alt }) {
   const wrap = useRef(null), canvas = useRef(null);

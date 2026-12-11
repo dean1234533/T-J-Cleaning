@@ -31,7 +31,7 @@ export default function Photo({ name, className = '', eager = false, ratio, para
   return (
     <div ref={box} className={`photo ${className}`} data-px={parallax ? '' : undefined} style={ratio ? { aspectRatio: ratio } : undefined}>
       {!failed ? (
-        <img src={img.src} alt={img.alt} loading={eager ? 'eager' : 'lazy'} decoding="async"
+        <img src={import.meta.env.BASE_URL + img.src.replace(/^\//, '')} alt={img.alt} loading={eager ? 'eager' : 'lazy'} decoding="async"
              fetchpriority={eager ? 'high' : 'auto'} onError={() => setFailed(true)} />
       ) : (
         <div className="photo-ph" role="img" aria-label={img.alt}>

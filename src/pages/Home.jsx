@@ -118,8 +118,8 @@ export default function Home() {
           </Reveal>
           <Reveal delay={150} className="price-list">
             <p className="eyebrow">Your quote considers</p>
-            <ul className="ticks">{pricingFactors.map((f) => <li key={f}>{f}</li>)}</ul>
-            <p className="note">A property assessment may be required before a final quotation.</p>
+            <ol className="factors">{pricingFactors.map((f, i) => <li key={f}><span className="fn">{String(i + 1).padStart(2, '0')}</span><span className="ft">{f}</span></li>)}</ol>
+            <p className="factors-note">A property assessment may be required before a final quotation.</p>
           </Reveal>
         </div>
       </section>

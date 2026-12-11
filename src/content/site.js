@@ -28,6 +28,7 @@ export const images = {
   oneoff:   { src: '/images/oneoff.jpg',   alt: 'A freshly cleaned living room ready for guests', caption: 'One-off · ready for guests' },
   move:     { src: '/images/move.jpg',     alt: 'An empty, freshly cleaned room ready to move into', caption: 'Move · empty bright room' },
   family:   { src: '/images/family.jpg',   alt: 'Three smiling women together in a warm family kitchen', caption: 'Owner & daughters — add your own photo' },
+  detail:   { src: '/images/detail.jpg',   alt: 'A bright, spotless kitchen with white cabinets, brass handles and a polished floor', caption: 'Detail · gleaming kitchen' },
   owner:    { src: '/images/owner.jpg',    alt: 'The business owner', caption: 'Owner portrait' },
   areas:    { src: '/images/areas.jpg',    alt: 'A Leeds street on a bright day', caption: 'Leeds streets' },
 };

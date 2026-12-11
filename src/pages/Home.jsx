@@ -44,7 +44,7 @@ export default function Home() {
 
       <section className="sec detail">
         <div className="wrap split">
-          <Reveal delay={0} className="detail-media"><Photo name="deep" ratio="4/5" parallax={0.06} /></Reveal>
+          <Reveal delay={0} className="detail-media"><Photo name="detail" ratio="4/5" parallax={0.06} /></Reveal>
           <Reveal delay={150}>
             <p className="eyebrow">Attention to detail</p>
             <h2>The small things are the ones you notice.</h2>

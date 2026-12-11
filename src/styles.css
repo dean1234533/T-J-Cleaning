@@ -233,9 +233,6 @@ p+p{margin-top:1rem}
 .hero-img img{transform-origin:50% 40%}
 @media(prefers-reduced-motion:reduce){.photo[data-px] img{transform:none!important}}
 /* scroll-scrubbed product turntable */
-.sbottle{position:relative;width:100%;max-width:520px;margin-inline:auto;background:#d9d2c8;overflow:hidden}
-.sbottle img,.sbottle canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.sbottle canvas{opacity:0;transition:opacity .4s}.sbottle canvas.on{opacity:1}
 .detail-media{display:flex;justify-content:center}
 
 /* ───── reviews: editorial dark layout ───── */

@@ -3,7 +3,6 @@ import Photo from '../components/Photo.jsx';
 import Reveal from '../components/Reveal.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Faq from '../components/Faq.jsx';
-import ScrollBottle from '../components/ScrollBottle.jsx';
 import Reviews from '../components/Reviews.jsx';
 import { useSeo } from '../lib/seo.js';
 import { services, whyUs, steps, pricingFactors } from '../content/site.js';
@@ -45,7 +44,7 @@ export default function Home() {
 
       <section className="sec detail">
         <div className="wrap split">
-          <Reveal delay={0} className="detail-media"><ScrollBottle alt="A cream spray bottle with a brushed gold trigger, turning slowly" /></Reveal>
+          <Reveal delay={0} className="detail-media"><Photo name="deep" ratio="4/5" parallax={0.06} /></Reveal>
           <Reveal delay={150}>
             <p className="eyebrow">Attention to detail</p>
             <h2>The small things are the ones you notice.</h2>

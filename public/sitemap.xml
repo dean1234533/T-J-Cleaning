@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace www.example.co.uk with your real domain before launch -->
+<!-- Replace t-and-j-cleaning.pages.dev with your real domain before launch -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.example.co.uk/</loc><priority>1.0</priority></url>
-  <url><loc>https://www.example.co.uk/services</loc><priority>0.9</priority></url>
-  <url><loc>https://www.example.co.uk/about</loc><priority>0.7</priority></url>
-  <url><loc>https://www.example.co.uk/areas</loc><priority>0.8</priority></url>
-  <url><loc>https://www.example.co.uk/quote</loc><priority>0.9</priority></url>
-  <url><loc>https://www.example.co.uk/contact</loc><priority>0.7</priority></url>
-  <url><loc>https://www.example.co.uk/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/</loc><priority>1.0</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/services</loc><priority>0.9</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/about</loc><priority>0.7</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/areas</loc><priority>0.8</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/quote</loc><priority>0.9</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/contact</loc><priority>0.7</priority></url>
+  <url><loc>https://t-and-j-cleaning.pages.dev/privacy</loc><priority>0.3</priority></url>
 </urlset>

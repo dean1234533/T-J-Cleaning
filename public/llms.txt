@@ -15,13 +15,13 @@ No fixed prices. Every quote is personalised, based on property size, bedrooms, 
 Leeds and selected surrounding areas. Requests outside listed areas are subject to approval.
 
 ## Pages
-- [Services](https://www.example.co.uk/services)
-- [About](https://www.example.co.uk/about)
-- [Areas We Cover](https://www.example.co.uk/areas)
-- [Request a Quote](https://www.example.co.uk/quote)
-- [Contact](https://www.example.co.uk/contact)
+- [Services](https://t-and-j-cleaning.pages.dev/services)
+- [About](https://t-and-j-cleaning.pages.dev/about)
+- [Areas We Cover](https://t-and-j-cleaning.pages.dev/areas)
+- [Request a Quote](https://t-and-j-cleaning.pages.dev/quote)
+- [Contact](https://t-and-j-cleaning.pages.dev/contact)
 
-<!-- Replace www.example.co.uk with the live domain before launch. -->
+<!-- Replace t-and-j-cleaning.pages.dev with the live domain before launch. -->
 
 ## Facts
 - Business: T & J Cleaning, Leeds, West Yorkshire, UK

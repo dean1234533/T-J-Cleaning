@@ -7,7 +7,7 @@
 export const site = {
   name: 'T & J Cleaning',
   tagline: 'Family-run home cleaning · Leeds',
-  domain: 'https://www.example.co.uk', // used for canonical/OG/structured data
+  domain: 'https://t-and-j-cleaning.pages.dev', // used for canonical/OG/structured data
   phone: '0113 496 0123',            // MADE-UP demo number (Ofcom drama range) — replace
   phoneHref: '441134960123',
   email: 'hello@tandjcleaning.example', // MADE-UP demo address — replace

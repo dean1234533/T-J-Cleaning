@@ -6,7 +6,7 @@ React + Vite front end, Cloudflare Pages Functions back end (KV for enquiries, o
 - `src/content/site.js` — business name, phone/email/WhatsApp, services, areas, copy, image slots. `[Square brackets]` = placeholders.
 - `functions/_travel.config.js` — PRIVATE travel zones (postcode outward codes) and default allowances.
 - Photos: drop files into `public/images/` named hero.jpg, intro.jpg, regular.jpg, deep.jpg, oneoff.jpg, move.jpg, family.jpg, owner.jpg, areas.jpg. Until then, tasteful placeholders show.
-- Replace `https://www.example.co.uk` in `site.js`, `public/sitemap.xml`, `public/robots.txt`.
+- Replace `https://t-and-j-cleaning.pages.dev` in `site.js`, `public/sitemap.xml`, `public/robots.txt`.
 
 ## Run / deploy
     npm install && npm run dev          # front end only

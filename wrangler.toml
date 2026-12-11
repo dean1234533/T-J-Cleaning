@@ -4,9 +4,9 @@ pages_build_output_dir = "dist"
 
 # Create these in the Cloudflare dashboard (or `wrangler kv namespace create ENQUIRIES`)
 # and uncomment with your real IDs:
-# [[kv_namespaces]]
-# binding = "ENQUIRIES"
-# id = "REPLACE_WITH_KV_ID"
+[[kv_namespaces]]
+binding = "ENQUIRIES"
+id = "4492fda01cf74792903d6611eb587e6d"
 #
 # [[r2_buckets]]          # optional: stores customer property photos
 # binding = "PHOTOS"
